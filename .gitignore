@@ -1,0 +1,15 @@
+# 编译产物
+hello
+hello.exe
+*.o
+*.obj
+*.out
+a.out
+
+# 未采用的截图（重截后可删除此目录）
+_unused/
+
+# 编辑器与系统文件
+.vscode/
+.DS_Store
+Thumbs.db
